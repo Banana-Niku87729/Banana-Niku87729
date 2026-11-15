@@ -1,1 +1,1 @@
-カスゴミデベロッパー
+Slop Developer.
